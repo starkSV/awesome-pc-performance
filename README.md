@@ -53,6 +53,7 @@ Whether you're building a new PC, diagnosing a bottleneck, or chasing more FPS �
 - [How Resolution Affects Bottlenecks](https://linustechtips.com/topic/1107079-will-increasing-resolution-improve-fps-in-case-of-a-cpu-bottleneck/) – Why higher resolutions reduce CPU bottlenecks and increase GPU load.
 - [Fixing FPS Drops: Bottleneck or Bug?](https://hone.gg/blog/fix-fps-drops/) – Identify the root cause of inconsistent performance in games.
 - [Best Balanced CPU-GPU Combos in 2025](#) – Avoid mismatch. A practical pairing guide for modern PC builders.
+- [Vodka GTA](https://vodkagta.com/#checker) – Independent setup guide and checker that suggests settings for the Vodka compatibility layer based on your selected PC hardware.
 
 ---
 
